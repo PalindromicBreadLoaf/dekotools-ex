@@ -39,3 +39,15 @@ dekodef = executable(
 	include_directories: inc,
 	install: true,
 )
+
+dep_png = dependency('libpng', version: '>=1.6', required: false)
+
+if dep_png.found()
+	dekotex = executable(
+		'dekotex',
+		dekotex_files,
+		include_directories: inc,
+		dependencies: dep_png,
+		install: true,
+	)
+endif

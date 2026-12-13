@@ -16,3 +16,8 @@ dekodef_files = files(
 )
 dekodef_files += bison.process('DefParser.ypp')
 dekodef_files += flex.process('DefLexer.lpp')
+
+dekotex_files = files(
+	'dekotex.cpp',
+	'TexEncoders.cpp',
+)
